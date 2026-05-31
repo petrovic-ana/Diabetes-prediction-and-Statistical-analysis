@@ -1,12 +1,8 @@
 # Diabetes Prediction and Statistical Analysis
 
-**SOM Project** — Ana Petrović (2023/3104)
+**SOM Project** — Ana Petrović
 
 Machine learning project for predicting diabetes from health and lifestyle indicators. The work combines exploratory data analysis, dimensionality reduction, and comparison of several tree-based classifiers on a highly imbalanced dataset.
-
-> For the full written report, see [`SOM-project-final.pdf`](SOM-project-final.pdf).
-
----
 
 ## Overview
 
@@ -86,13 +82,10 @@ Threshold tuning on HistGradientBoosting shows that lowering the decision thresh
 ## Project Structure
 
 ```
-.
 ├── SOM_project.ipynb          # Main analysis notebook
 ├── SOM-project-final.pdf      # Final project report
 ├── diabetes_dataset.csv       # Dataset
 ├── README.md
-└── html+slike/
-    └── SOM_projekat.html      # Exported notebook (HTML)
 ```
 
 ---
@@ -117,24 +110,6 @@ pip install numpy pandas seaborn matplotlib scikit-learn imbalanced-learn jupyte
 
 ---
 
-## How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/petrovic-ana/Diabetes-prediction-and-Statistical-analysis.git
-   cd Diabetes-prediction-and-Statistical-analysis
-   ```
-
-2. Place `diabetes_dataset.csv` in the project root (included in this repo).
-
-3. Start Jupyter and open the notebook:
-   ```bash
-   jupyter notebook SOM_project.ipynb
-   ```
-
-4. Run all cells from top to bottom.
-
----
 
 ## Key Findings
 
@@ -144,14 +119,3 @@ pip install numpy pandas seaborn matplotlib scikit-learn imbalanced-learn jupyte
 - **LDA** confirms that classes are separable but with substantial overlap, which explains the moderate F1 scores despite reasonable AUC values.
 
 ---
-
-## Author
-
-**Ana Petrović** — index 2023/3104  
-Course: **SOM** (Statistical Analysis and Machine Learning), ETF, University of Belgrade
-
----
-
-## License
-
-This project was created for academic purposes as part of the SOM course.
